@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/Django-6.0.6-092E20.svg" alt="Django Version">
   <img src="https://img.shields.io/badge/Bootstrap-5-563D7C.svg" alt="Bootstrap Version">
   <img src="https://img.shields.io/badge/Database-postgreSQL-003B57.svg" alt="Database">
-  <[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)>
+  <a href="LICENSE"> <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License"> </a>
 </p>
 
 O **Personal Task Manager** é um sistema web intuitivo e organizado para gerenciamento de tarefas, desenvolvido com o framework Django. O projeto permite aos usuários criar, visualizar, editar e excluir tarefas de maneira eficiente, ajudando na organização diária.
